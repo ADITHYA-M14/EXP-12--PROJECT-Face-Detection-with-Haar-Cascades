@@ -1,6 +1,6 @@
 # Face Detection using Haar Cascades with OpenCV and Matplotlib
-## Name : MIDHUN S
-## Reg No : 212224230158
+## Name : ADITHYA M
+## Reg No : 212224230008
 ## Aim
 
 To write a Python program using OpenCV to perform the following image manipulations:  
@@ -165,34 +165,36 @@ plt.show()
 ## OUTPUT
 
 ### Original Image
-<img width="610" height="373" alt="image" src="https://github.com/user-attachments/assets/c739bec4-3375-4548-add8-5a7e756bea09" />
+<img width="552" height="343" alt="image" src="https://github.com/user-attachments/assets/e3def627-a824-42fa-aaf3-af5ab38ab9f5" />
 
 
 
 
 ### Segmented ROI
 
-<img width="555" height="340" alt="image" src="https://github.com/user-attachments/assets/3cdfeaa5-0cca-4dba-b051-a33b43484d7c" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/f4c9654a-ab51-4ab3-a6f6-3fec202795f3" />
+
 
 
 ### Original Image
-<img width="556" height="337" alt="image" src="https://github.com/user-attachments/assets/ec1dbfe7-9e59-4fc2-8e64-289c8e23f342" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/10e137b4-eebc-4de3-a68f-ab2e035a302d" />
 
 
 ### Canny Edge Detection
 
-<img width="602" height="378" alt="image" src="https://github.com/user-attachments/assets/de9f6892-4cde-4beb-bbfb-20bc5ce9d49e" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/6143a14b-d476-4cf0-b237-4d7c14914a51" />
+
 
 
 
 ### Handwriting Detection
-<img width="597" height="368" alt="image" src="https://github.com/user-attachments/assets/9faa239c-e74e-4a5b-ab56-48bfd5cb5c6e" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/88fcd617-7168-49ca-85d1-90fb05cb05da" />
 
 
 
 ### Object Detection with MobileNet-SSD
 
-<img width="555" height="347" alt="image" src="https://github.com/user-attachments/assets/a832bdf7-c72d-4cbb-b42a-0bb96af1cc89" />
+<img width="515" height="320" alt="image" src="https://github.com/user-attachments/assets/a22e8719-50b0-4fad-9882-2f64994a49ad" />
 
 
 
